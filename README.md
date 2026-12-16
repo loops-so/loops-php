@@ -1168,7 +1168,7 @@ $result = $loops->transactional->update(
 
 Ensure a transactional email has a draft email message. If a draft already exists it is returned unchanged; otherwise a new empty draft is created.
 
-[API Reference](https://loops.so/docs/api-reference/ensure-transactional-email-draft)
+[API Reference](https://loops.so/docs/api-reference/ensure-transactional-draft)
 
 #### Parameters
 
@@ -1239,7 +1239,7 @@ $imageUrl = $result['finalUrl'];
 
 Get a list of Loops' dedicated sending IP addresses.
 
-[API Reference](https://loops.so/docs/api-reference/get-dedicated-sending-ips)
+[API Reference](https://loops.so/docs/api-reference/dedicated-sending-ips)
 
 #### Parameters
 
